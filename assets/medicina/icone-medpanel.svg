@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="MedPanel">
+  <defs>
+    <linearGradient id="selo" x1="0.33" y1="0.03" x2="0.67" y2="0.97">
+      <stop offset="0" stop-color="#c9a85a"/>
+      <stop offset="1" stop-color="#8d6d26"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" fill="url(#selo)"/>
+  <g transform="translate(46.08 46.08) scale(4.16)">
+    <path d="M12 3l2.2 5.1L20 9.3l-4.4 3.9L17 19l-5-2.9L7 19l1.4-5.8L4 9.3l5.8-1.2z" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

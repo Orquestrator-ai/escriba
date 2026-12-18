@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="Store">
+  <defs>
+    <linearGradient id="chao" x1="0" y1="0.1" x2="1" y2="0.6">
+      <stop offset="0" stop-color="#062c21"/><stop offset="0.54" stop-color="#0a3350"/><stop offset="1" stop-color="#1b2f6c"/>
+    </linearGradient>
+    <radialGradient id="verde"><stop offset="0" stop-color="#1c9c6c"/><stop offset="0.72" stop-color="#127050" stop-opacity="0"/></radialGradient>
+    <radialGradient id="azul"><stop offset="0" stop-color="#408cff" stop-opacity="0.98"/><stop offset="0.78" stop-color="#2c64d0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="ambar"><stop offset="0" stop-color="#f4cc60"/><stop offset="0.46" stop-color="#e2b440" stop-opacity="0.6"/><stop offset="1" stop-color="#e2b440" stop-opacity="0"/></radialGradient>
+    <radialGradient id="rubro"><stop offset="0" stop-color="#e84a36"/><stop offset="0.46" stop-color="#e84a36" stop-opacity="0.55"/><stop offset="1" stop-color="#e84a36" stop-opacity="0"/></radialGradient>
+    <clipPath id="caixa"><rect width="192" height="192"/></clipPath>
+  </defs>
+  <g clip-path="url(#caixa)">
+    <rect width="192" height="192" fill="url(#chao)"/>
+    <ellipse cx="-10" cy="226" rx="150" ry="170" fill="url(#verde)"/>
+    <ellipse cx="80" cy="-70" rx="150" ry="190" fill="url(#azul)"/>
+    <ellipse cx="200" cy="214" rx="84" ry="120" fill="url(#ambar)"/>
+    <ellipse cx="206" cy="2" rx="80" ry="110" fill="url(#rubro)"/>
+  </g>
+  <g transform="translate(52 52) scale(6.2857)" fill="#ffffff">
+    <rect x="0.5" y="0.5" width="5.6" height="5.6" rx="1.6"/><rect x="7.9" y="0.5" width="5.6" height="5.6" rx="1.6"/>
+    <rect x="0.5" y="7.9" width="5.6" height="5.6" rx="1.6"/><rect x="7.9" y="7.9" width="5.6" height="5.6" rx="1.6"/>
+  </g>
+</svg>

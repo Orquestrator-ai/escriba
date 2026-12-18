@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://escriba.orquestrator.ai/sitemap.xml

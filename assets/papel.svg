@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="185" height="185" viewBox="0 0 185 185">
+<filter id="fibra" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".86" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><path fill="#fff" filter="url(#fibra)" d="M0 0h185v185H0z"/>
+</svg>
