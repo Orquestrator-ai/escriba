@@ -278,3 +278,12 @@ dialog .botao{margin:1.4rem 0 .45rem}
  .c2-rodape .redes{gap:8px}
 }
 @media(max-width:355px){.plano{padding:1.22rem 1.06rem}.plano .valor{font-size:2.93rem}.plano h3 em{font-size:.765rem}.inclui li{font-size:.92rem}}
+
+/* O cabeçalho usa a paleta da página mesmo quando o navegador troca de tema durante a abertura da guia. */
+html[data-tema=claro] .c2-barra .barra{--acesa:#1d1d1f;--apagada:#555451}
+html[data-tema=escuro] .c2-barra .barra{--acesa:#fff;--apagada:#d0ccc3}
+html[data-tema] .c2-barra .barra :is(.menu.do-produto,.chave) a{
+ color:var(--apagada);-webkit-text-fill-color:currentColor;transition:none;
+}
+html[data-tema] .c2-barra .barra :is(.menu.do-produto,.chave) a:is([aria-current],.chamada,:hover,:focus-visible){color:var(--acesa)}
+html[data-tema] .c2-barra .barra :is(.tema,.entrar,.sanduiche){color:var(--acesa);transition:none}
