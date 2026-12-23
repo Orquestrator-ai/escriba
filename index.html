@@ -1,256 +1,236 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-tema="claro" data-fase="antes">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Escriba — Transcrição de aulas e reuniões no iPhone</title>
-  <meta name="description" content="O Escriba transcreve aulas e reuniões com vocabulário médico. Explore uma transcrição, conheça os planos e peça para experimentar por 7 dias no lançamento.">
-  <meta name="theme-color" content="#faf6ee">
-  <link rel="canonical" href="https://escriba.orquestrator.ai/">
-  <link rel="icon" type="image/webp" href="assets/icone.webp">
-  <link rel="apple-touch-icon" href="assets/icone.webp">
-  <meta property="og:locale" content="pt_BR">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Você escuta. O Escriba anota.">
-  <meta property="og:description" content="Transcrição de aulas e reuniões com vocabulário médico. Encontre a frase que procura nas suas notas.">
-  <meta property="og:url" content="https://escriba.orquestrator.ai/">
-  <meta property="og:image" content="https://escriba.orquestrator.ai/assets/escriba.png">
-  <meta property="og:image:alt" content="Escriba. Uma onda sonora atravessa uma gravura do coração.">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="preload" href="assets/serif.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/italico.woff2" as="font" type="font/woff2" crossorigin>
-  <!-- recursos -->
-<script src="tema.js"></script>
-  <link rel="stylesheet" href="assets/casa/barra.css">
-  <link rel="stylesheet" href="assets/casa/rodape.css">
-  <script defer src="assets/casa/barra.js"></script>
-<!-- /recursos -->
-  <link rel="stylesheet" href="estilo.css">
-  <link rel="stylesheet" href="vitrine.css">
-  <script defer src="escriba.js"></script>
-  <script defer src="beneficio.js" data-conta="pendente"></script>
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Escriba","applicationCategory":"EducationalApplication","operatingSystem":"iOS 26 ou posterior","description":"Transcrição de aulas e reuniões com vocabulário médico.","publisher":{"@type":"Organization","name":"Orquestrator","url":"https://orquestrator.ai/"},"url":"https://escriba.orquestrator.ai/","image":"https://escriba.orquestrator.ai/assets/escriba.png","inLanguage":"pt-BR"}
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Escriba: transcreve aula e reunião e traduz do inglês, no iPhone</title>
+<meta name="description" content="O Escriba escreve em português enquanto a pessoa fala, mesmo quando ela fala inglês. Confere os termos médicos, faz o resumo e trabalha dentro do iPhone. 14 dias de teste.">
+<meta name="theme-color" content="#faf6ee">
+<link rel="icon" type="image/webp" href="pagina/icone.webp">
+<script>(()=>{const r=document.documentElement;let p;try{p=localStorage.getItem('orq-escriba-tema')}catch{}r.dataset.tema=p==='escuro'||(p!=='claro'&&matchMedia('(prefers-color-scheme:dark)').matches)?'escuro':'claro';})()</script>
+<link rel="canonical" href="https://escriba.orquestrator.ai/">
+<link rel="apple-touch-icon" href="assets/icone.webp">
+<meta property="og:locale" content="pt_BR"><meta property="og:type" content="website"><meta property="og:title" content="Você escuta. O Escriba anota."><meta property="og:description" content="O Escriba escreve em português enquanto a pessoa fala, mesmo quando ela fala inglês. Confere os termos médicos, faz o resumo e trabalha dentro do iPhone. 14 dias de teste."><meta property="og:url" content="https://escriba.orquestrator.ai/"><meta property="og:image" content="https://escriba.orquestrator.ai/assets/escriba.png"><meta property="og:image:alt" content="Escriba. Uma onda sonora atravessa uma gravura do coração."><meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="pagina/serif.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="pagina/italico.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="pagina/estilo.css">
 </head>
-<body id="inicio">
-  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
-  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-    <symbol id="externo" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
-    <symbol id="descer" viewBox="0 0 24 24"><path d="m5 5 14 14M19 6v13H6"/></symbol>
-    <symbol id="fechar" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
-    <symbol id="mais" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
-    <symbol id="menos" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
-  </svg>
-  <!-- topo -->
-<div class="c2-barra do-tema"><header class="barra" data-peca="barra" data-sem-memoria><a class="marca" href="https://orquestrator.ai/" aria-label="Orquestrator — página inicial"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="23.4" fill="none" stroke="currentColor" stroke-width="5"></circle><rect x="24.3" y="24.3" width="15.4" height="15.4" rx="2.4" transform="rotate(45 32 32)" fill="currentColor"></rect></svg></a><nav class="chave" aria-label="Os dois lados da casa" data-lado="medicina"><a href="https://orquestrator.ai/" data-lado="orquestrator"><span>Orquestrator</span></a><a href="https://orquestrator.ai/medicina/" data-lado="medicina" aria-current="true"><span>Medicina</span></a></nav><nav class="menu do-produto" aria-label="Nesta página"><span class="produto">ESCRIBA</span><a href="#como-funciona">Como funciona</a><a href="#planos" class="chamada">Planos</a><a href="termos/">Termos e privacidade</a></nav><div class="lado"><button class="redondo tema" type="button" data-tema-botao aria-pressed="false" aria-label="Tema escuro">
-      <svg class="sol" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1.2v1.6M8 13.2v1.6M1.2 8h1.6M13.2 8h1.6M3.2 3.2l1.1 1.1M11.7 11.7l1.1 1.1M3.2 12.8l1.1-1.1M11.7 4.3l1.1-1.1"/></svg>
-      <svg class="lua" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M13.4 9.6A5.6 5.6 0 0 1 6.4 2.6a5.6 5.6 0 1 0 7 7z"/></svg>
-    </button><a class="entrar" href="https://orquestrator.ai/home/medicina/"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="8" cy="5.4" r="2.9"></circle><path d="M2.6 14.2c.5-2.9 2.6-4.5 5.4-4.5s4.9 1.6 5.4 4.5" stroke-linecap="round"></path></svg><span>Entrar</span></a><a aria-label="Store" class="loja-botao" href="https://orquestrator.ai/store/"><svg viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect x="0.5" y="0.5" width="5.6" height="5.6" rx="1.6"></rect><rect x="7.9" y="0.5" width="5.6" height="5.6" rx="1.6"></rect><rect x="0.5" y="7.9" width="5.6" height="5.6" rx="1.6"></rect><rect x="7.9" y="7.9" width="5.6" height="5.6" rx="1.6"></rect></svg>Store</a><button class="sanduiche" type="button" aria-label="Menu" aria-expanded="false" aria-controls="gaveta-da-casa"><i></i></button></div><nav class="gaveta" id="gaveta-da-casa" aria-label="Menu" hidden><span class="produto">ESCRIBA</span><a href="#como-funciona">Como funciona</a><a href="#planos" class="chamada">Planos</a><a href="termos/">Termos e privacidade</a><a href="https://orquestrator.ai/home/medicina/"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="8" cy="5.4" r="2.9"></circle><path d="M2.6 14.2c.5-2.9 2.6-4.5 5.4-4.5s4.9 1.6 5.4 4.5" stroke-linecap="round"></path></svg>Entrar</a><button type="button" data-tema-botao aria-pressed="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M13.4 9.6A5.6 5.6 0 0 1 6.4 2.6a5.6 5.6 0 1 0 7 7z"/></svg>Tema escuro</button></nav></header></div>
-<!-- /topo -->
-  <main class="largura" id="conteudo">
-    <section class="capa" aria-labelledby="titulo">
-      <div class="abertura">
-        <div class="assinatura-app"><img src="assets/icone.webp" width="64" height="64" alt="Ícone do Escriba com pena e tinteiro"><span>Escriba</span></div>
-        <h1 id="titulo">Você escuta.<br>O Escriba <em>anota.</em></h1>
-        <p>Transcrição de aulas e reuniões com vocabulário médico.</p>
-        <div class="acoes">
-          <a class="botao" href="#planos">Conhecer os planos <svg aria-hidden="true"><use href="#descer"/></svg></a>
-          <div class="lojas" role="group" aria-label="Disponibilidade nas lojas">
-            <a class="selo apple" href="#disponibilidade" data-loja="apple" aria-label="App Store — receber aviso de disponibilidade"><img src="assets/app-store.svg" alt="App Store" width="120" height="40"></a>
-            <a class="selo google" href="#disponibilidade" data-loja="google" aria-label="Google Play — consultar disponibilidade para Android"><img src="assets/google-play.png" alt="Google Play" width="646" height="250"></a>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+
+<header class="topo">
+  <a class="nome" href="#inicio" aria-label="Escriba, início"><img src="pagina/icone.webp" width="66" height="66" alt="">Escriba</a>
+  <nav aria-label="Nesta página"><a href="#termos-medicos">Termos médicos</a><a href="#ingles">Inglês</a><a href="#resumo">Resumo</a><a href="#planos">Preço</a><a href="#perguntas">Perguntas</a></nav>
+  <button class="tema" type="button" aria-label="Trocar entre claro e escuro"><svg class="sol" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1.2v1.6M8 13.2v1.6M1.2 8h1.6M13.2 8h1.6M3.2 3.2l1.1 1.1M11.7 11.7l1.1 1.1M3.2 12.8l1.1-1.1M11.7 4.3l1.1-1.1"/></svg><svg class="lua" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M13.4 9.6A5.6 5.6 0 0 1 6.4 2.6a5.6 5.6 0 1 0 7 7z"/></svg></button>
+  <a class="botao so-antes" href="mailto:contato@orquestrator.app?subject=Quero%20o%20Escriba%20quando%20sair&amp;body=Ol%C3%A1!%20Quero%20saber%20quando%20o%20Escriba%20chegar%20%C3%A0%20App%20Store.">Avise-me</a>
+</header>
+
+<main id="conteudo">
+
+<section class="capa folha" id="inicio" aria-labelledby="titulo">
+  <div class="promessa">
+    <h1 id="titulo">Você escuta.<br>O Escriba <em>anota.</em></h1>
+    <p class="sub">Aula, reunião, palestra: o texto aparece em português enquanto a pessoa fala, mesmo quando ela fala inglês. <br class="largo">No fim, ele confere os termos médicos.</p>
+    <div class="ir so-antes" id="aviso">
+      <a class="botao" href="mailto:contato@orquestrator.app?subject=Quero%20o%20Escriba%20quando%20sair&amp;body=Ol%C3%A1!%20Quero%20saber%20quando%20o%20Escriba%20chegar%20%C3%A0%20App%20Store." data-baixar>Avise-me quando sair</a>
+      <p><b>Em preparação para a App Store.</b><br>14 dias de teste, sem cobrança. Depois, R$&nbsp;39,90 por mês ou R$&nbsp;359,00 por ano.</p>
+    </div>
+    <p class="ficha">iPhone 13 ou mais novo, com iOS 26. Resumo a partir do 15&nbsp;Pro. Feito no Brasil.</p>
+  </div>
+
+  <div class="cena" id="cena" data-cena="aula">
+    <div class="cenas" role="tablist" aria-label="Escolha uma cena">
+      <button type="button" role="tab" id="aba-aula" aria-selected="true" aria-controls="fone" data-cena="aula">Aula</button>
+      <button type="button" role="tab" id="aba-palestra" aria-selected="false" aria-controls="fone" tabindex="-1" data-cena="palestra">Palestra em inglês</button>
+      <button type="button" role="tab" id="aba-reuniao" aria-selected="false" aria-controls="fone" tabindex="-1" data-cena="reuniao">Reunião</button>
+    </div>
+    <p class="falado" aria-hidden="true" hidden><span class="rotulo">Voz sintética, em inglês</span><q lang="en"></q></p>
+    <div class="palco">
+    <img class="coracao" src="pagina/coracao-900.webp" width="900" height="900" alt="" fetchpriority="high">
+    <canvas class="onda" aria-hidden="true"></canvas>
+    <button type="button" class="ouvir" aria-label="Ouvir a aula"><svg class="toca" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.2v15.6a.8.8 0 0 0 1.2.7l12.3-7.8a.8.8 0 0 0 0-1.4L8.200 3.500A.8.8 0 0 0 7 4.200z"/></svg><svg class="pausa" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.500 4h3.800v16H6.500zM13.700 4h3.800v16h-3.800z"/></svg><span>Ouvir<i> a aula</i></span></button>
+    <div class="fone" id="fone" role="tabpanel" tabindex="0" aria-labelledby="aba-aula">
+      <div class="tela" data-passo="nota" aria-hidden="true">
+        <div class="hora"><span>09:41</span><svg viewBox="0 0 70 14" fill="currentColor"><path d="M0 9.500h3V13H0zM5 7h3v6H5zM10 4h3v9h-3zM15 1h3v12h-3zM33 3.200c2.800 0 5.300 1 7.200 2.800l1.300-1.400A12 12 0 0 0 33 1.200a12 12 0 0 0-8.500 3.400L25.800 6A10.300 10.300 0 0 1 33 3.200zm0 3.700c1.700 0 3.300.7 4.500 1.800l1.300-1.400A8.400 8.400 0 0 0 33 4.900c-2.200 0-4.300.9-5.800 2.400l1.300 1.400A6.500 6.500 0 0 1 33 6.900zm0 3.500-2.500 2 2.500 2.100 2.500-2.100z"/><rect x="45.500" y="1.500" width="20" height="10.500" rx="3" fill="none" stroke="currentColor" opacity=".5"/><rect x="47" y="3" width="17" height="7.500" rx="1.700"/><path d="M67 5v3.500c.9-.3 1.500-1 1.500-1.700S67.900 5.300 67 5z"/></svg></div>
+        <div class="cabeca"><span>Escriba</span><svg viewBox="0 0 96 22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6H5.500A2.500 2.500 0 0 0 3 8.500v8A2.500 2.500 0 0 0 5.500 19h9a2.500 2.500 0 0 0 2.500-2.500v-8A2.500 2.500 0 0 0 14.500 6H12M10 2.500V13M7 10.200l3 3 3-3"/><path d="M55 13.200A7.500 7.500 0 0 1 45.300 3.500a7.700 7.700 0 1 0 9.700 9.700z"/><path d="M77 5h3m6 0h7M77 11h9m6 0h1M77 17h2m6 0h8"/><circle cx="83" cy="5" r="2.500"/><circle cx="89" cy="11" r="2.500"/><circle cx="82" cy="17" r="2.500"/></svg></div>
+        <div class="passos">
+          <div class="passo gravar">
+            <p class="estado"><i></i><span>Gravando no iPhone</span></p>
+            <p class="relogio">00:23</p>
+            <canvas class="mini"></canvas>
+            <div class="papel"><div class="vivo"></div></div>
+            <div class="controles"><div><svg viewBox="0 0 14 18" fill="none" stroke="currentColor" stroke-width="1.500" stroke-linejoin="round"><path d="M2 1.500h10v15l-5-4-5 4z"/></svg>Marcar</div><b><svg viewBox="0 0 20 24" fill="currentColor"><rect x="3" y="3" width="4.600" height="18" rx="1"/><rect x="12.400" y="3" width="4.600" height="18" rx="1"/></svg></b><div class="fim"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.500"><rect x="2" y="2" width="14" height="14" rx="1.500"/></svg>Terminar</div></div>
+          </div>
+          <div class="passo nota">
+            <time>22 de dez., 09:41</time>
+            <h3>Fibrilação atrial</h3>
+            <div class="abinhas"><span class="vale">Texto corrido</span><span>Corrigido</span><span>Por pessoa</span></div>
+            <p class="ajustes"><u>3 termos ajustados</u></p>
+            <div class="limpo">Bom pessoal, vamos lá, hoje a gente fala de anticoagulação na fibrilação atrial, que é tema de todo plantão, né? A primeira pergunta é esse doente tem prótese mecânica ou estenose mitral moderada ou grave. Se tem <ins>é varfarina</ins>, não tem conversa. Se não tem a primeira escolha, é o anticoagulante direto, Rivaroxabana, <ins>apixabana</ins>, <ins>dabigatrana</ins> e Edoxabana. Os quatro caem na prova.</div>
           </div>
         </div>
-        <small class="estado-lojas">Download ainda indisponível. Escolha uma loja para pedir um aviso.</small>
+        <div class="abas"><span>Gravar</span><span>Nota</span><span>Biblioteca</span></div>
       </div>
-      <figure class="estampa" aria-label="Gravura ilustrativa de um coração com uma onda de áudio">
-        <div class="prancha">
-          <div class="registro"></div>
-          <img class="coracao" src="assets/coracao.webp" width="1254" height="1254" fetchpriority="high" alt="">
-          <svg class="onda" viewBox="0 0 560 112" aria-hidden="true" preserveAspectRatio="none">
-            <path d="M0 56H560" stroke="currentColor" stroke-width="1" opacity=".6"/>
-            <g id="barras" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"></g>
-          </svg>
-        </div>
-        <figcaption>Fig. 01 <span>—</span> Coração</figcaption>
-      </figure>
-    </section>
-
-    <section class="busca" id="como-funciona" aria-labelledby="pergunta">
-      <div class="busca-form">
-        <h2 id="pergunta">Em que minuto <em>mesmo?</em></h2>
-        <p>Busque uma palavra e encontre a frase na transcrição.</p>
-        <label class="campo" for="pesquisa">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.25" cy="10.25" r="6.75"/><path d="m15.5 15.5 5.3 5.3"/></svg>
-          <input id="pesquisa" type="search" aria-label="Buscar nos exemplos" value="valva mitral" placeholder="Buscar no exemplo" maxlength="70" autocomplete="off" spellcheck="false">
-        </label>
-        <small id="resultado" role="status">Exemplo de aula · 1 trecho encontrado</small>
-      </div>
-      <div class="caderno">
-        <div class="amostras" role="group" aria-label="Transcrição de exemplo">
-          <button type="button" data-nota="aula" aria-pressed="true">Aula</button>
-          <button type="button" data-nota="reuniao" aria-pressed="false">Reunião</button>
-          <span>Exemplo ilustrativo</span>
-        </div>
-        <ol id="nota" aria-label="Trechos da transcrição de exemplo">
-          <li><time datetime="PT8M12S">08:12</time><span>Vamos voltar ao desenho do coração.</span></li>
-          <li><time datetime="PT12M34S">12:34</time><span>Reparem no ventrículo esquerdo e na <mark>valva mitral</mark>.</span></li>
-          <li><time datetime="PT18M6S">18:06</time><span>No próximo slide, vamos identificar o septo.</span></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="aplicativo" id="no-iphone" aria-labelledby="recursos">
-      <div class="vitrine">
-        <button type="button" class="telefone" id="ampliar" aria-label="Ampliar a tela do Escriba">
-          <img id="tela" src="assets/gravar.webp" width="840" height="1826" alt="Tela Gravar do Escriba no modo português, com microfone e vocabulário médico incluído." loading="lazy">
-        </button>
-      </div>
-      <div class="recursos">
-        <h2 id="recursos">Volte à frase que <em>importa.</em></h2>
-        <p>Perdeu o nome de uma estrutura no meio da aula? Toque na frase e ouça de novo, sem procurar o minuto certo na gravação.</p>
-        <div class="opcoes">
-          <details name="recurso" open data-tela="gravar">
-            <summary>Vocabulário médico <svg aria-hidden="true"><use href="#mais"/></svg></summary>
-            <p>Grave pelo microfone ou importe um áudio. O vocabulário médico em português ajuda o Escriba a reconhecer os termos da aula.</p>
-          </details>
-          <details name="recurso" data-tela="gravar-ingles">
-            <summary>Português e inglês <svg aria-hidden="true"><use href="#mais"/></svg></summary>
-            <p>Fale em português e acompanhe o texto em português. Hoje, o app também traduz do inglês para o português. A tradução do português para o inglês ainda não está disponível.</p>
-          </details>
-          <details name="recurso" data-tela="biblioteca">
-            <summary>Suas notas no iPhone <svg aria-hidden="true"><use href="#mais"/></svg></summary>
-            <p>Busque uma palavra nas suas notas, abra a gravação e exporte o texto em PDF, TXT ou Markdown. O áudio e as notas ficam no aparelho, separados por conta.</p>
-          </details>
-        </div>
-        <p class="alerta"><strong>Transcrição em desenvolvimento.</strong> Confira o áudio original antes de usar o texto. <a href="termos/#revisao">Cuidados no uso médico</a></p>
-        <a class="ficha" href="https://orquestrator.ai/store/dito/">Ficha do Escriba na Store <svg aria-hidden="true"><use href="#externo"/></svg></a>
-      </div>
-    </section>
-
-    <section class="planos" id="planos" aria-labelledby="preco">
-      <div class="convite">
-        <h2 id="preco">Teste por <em>7 dias.</em></h2>
-        <p>Os dois planos incluem todos os recursos. Depois do teste, é preciso assinar para continuar.</p>
-      </div>
-      <div class="ofertas">
-        <article class="plano mensal" aria-label="Plano mensal">
-          <h3>Mensal</h3>
-          <p class="valor">R$ 39,90 <span>por mês</span></p>
-          <p class="economia">Pague mês a mês, sem compromisso anual.</p>
-          <ul class="inclui" aria-label="Recursos do plano mensal">
-            <li>Transcrição ao vivo em português</li>
-            <li>Tradução do inglês para o português</li>
-            <li>Vocabulário médico e termos personalizados</li>
-            <li>Gravação e importação de arquivos de áudio</li>
-            <li>Busca nas notas e reprodução por trecho</li>
-            <li>Edição reversível, pastas e lixeira</li>
-            <li>Separação de falas e resumos com IA*</li>
-            <li>Perguntas sobre as notas com o Ask AI*</li>
-            <li>Áudio e notas guardados no iPhone</li>
-            <li>Exportação em PDF, TXT e Markdown</li>
-          </ul>
-          <a class="botao contorno" data-plano="mensal" href="mailto:contato@orquestrator.app?subject=Escriba%20%E2%80%94%20teste%20mensal">Quero testar o mensal <svg aria-hidden="true"><use href="#externo"/></svg></a>
-        </article>
-        <article class="plano anual" aria-label="Plano anual">
-          <h3>Anual <em>25% de desconto</em></h3>
-          <p class="valor" id="valor-anual">R$ 359,00 <span>por ano</span></p>
-          <p class="economia" id="economia-anual">Economize R$ 119,80 em relação a 12 mensalidades.</p>
-          <ul class="inclui" aria-label="Recursos do plano anual">
-            <li>Transcrição ao vivo em português</li>
-            <li>Tradução do inglês para o português</li>
-            <li>Vocabulário médico e termos personalizados</li>
-            <li>Gravação e importação de arquivos de áudio</li>
-            <li>Busca nas notas e reprodução por trecho</li>
-            <li>Edição reversível, pastas e lixeira</li>
-            <li>Separação de falas e resumos com IA*</li>
-            <li>Perguntas sobre as notas com o Ask AI*</li>
-            <li>Áudio e notas guardados no iPhone</li>
-            <li>Exportação em PDF, TXT e Markdown</li>
-          </ul>
-          <a class="botao" data-plano="anual" href="mailto:contato@orquestrator.app?subject=Escriba%20%E2%80%94%20teste%20anual">Quero testar o anual <svg aria-hidden="true"><use href="#externo"/></svg></a>
-        </article>
-      </div>
-      <p class="condicoes-recursos">* A separação de falas requer modelos adicionais. Os recursos de IA dependem do aparelho, do idioma e da disponibilidade dos modelos. <a href="termos/#dados">Como funciona o processamento</a>.</p>
-      <aside class="beneficio" aria-labelledby="medpanel">
-        <div>
-          <h3 id="medpanel">Já assina o MedPanel anual?</h3>
-          <p>Use a mesma Conta Orquestrator para ter <strong>50% de desconto</strong> sobre 12 mensalidades do Escriba. O desconto substitui o de 25%.</p>
-        </div>
-        <div class="preco-especial">
-          <p>R$ 239,40 <span>por ano</span></p>
-          <a data-plano="medpanel" href="mailto:contato@orquestrator.app?subject=Escriba%20%E2%80%94%20benef%C3%ADcio%20MedPanel">Quero o benefício <svg aria-hidden="true"><use href="#externo"/></svg></a>
-        </div>
-      </aside>
-
-      <section class="secao st" aria-labelledby="loja">
-    <div class="st-arte">
-      <a class="st-porta" href="https://orquestrator.ai/store/" tabindex="-1" aria-hidden="true"></a>
-      <div class="st-aurora" aria-hidden="true"><i class="st-verde"></i><i class="st-azul"></i><i class="st-ambar"></i><i class="st-rubro"></i></div>
-      <div class="st-vitrine" aria-hidden="true">
-        <i class="st-trilho" style="--d:91%"></i><i class="st-trilho" style="--d:56%"></i><i class="st-trilho" style="--d:26%"></i>
-        <div class="st-volta" style="--r:0.455;--t:0.13;--v:84s"><span class="st-p" style="--a:18deg"><img src="assets/medicina/icone-medpanel.svg" alt="" width="64" height="64" decoding="async"></span><span class="st-p" style="--a:108deg"><img src="assets/medicina/calculadora-gestacional.webp" alt="" width="64" height="64" decoding="async"></span><span class="st-p" style="--a:198deg"><img src="assets/medicina/escriba.webp" alt="" width="64" height="64" decoding="async"></span><span class="st-p" style="--a:288deg"><img src="assets/medicina/orquestrator-app.webp" alt="" width="64" height="64" decoding="async"></span></div>
-        <div class="st-volta st-inv" style="--r:0.28;--t:0.11;--v:62s"><span class="st-p" style="--a:70deg"><img src="assets/medicina/escala.webp" alt="" width="64" height="64" decoding="async"></span><span class="st-p" style="--a:190deg"><img src="assets/medicina/agenda-med.webp" alt="" width="64" height="64" decoding="async"></span><span class="st-p" style="--a:310deg"><img src="assets/medicina/tev.svg" alt="" width="64" height="64" decoding="async"></span></div>
-        <div class="st-volta" style="--r:0.13;--t:0.095;--v:46s"><span class="st-p" style="--a:35deg"><img src="assets/medicina/quadro.webp" alt="" width="64" height="64" decoding="async"></span><span class="st-p" style="--a:215deg"><img src="assets/medicina/cofre.webp" alt="" width="64" height="64" decoding="async"></span></div>
-        <span class="st-centro"><svg viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect x="0.5" y="0.5" width="5.6" height="5.6" rx="1.6"/><rect x="7.9" y="0.5" width="5.6" height="5.6" rx="1.6"/><rect x="0.5" y="7.9" width="5.6" height="5.6" rx="1.6"/><rect x="7.9" y="7.9" width="5.6" height="5.6" rx="1.6"/></svg></span>
-      </div>
-      <h2 class="st-titulo" id="loja"><span>Venha conhecer</span> <span>todos os nossos</span> <span>produtos.</span></h2>
-      <p class="so-leitor">Arte animada: os ícones dos aplicativos da casa giram em três órbitas em volta do sinal da Store, sobre as quatro cores do botão dela.</p>
+      <p class="so-lido" id="leitura">Demonstração do Escriba. A pessoa fala, o rascunho aparece na hora e, no fim, o aplicativo ajusta os termos: varfarina, apixabana e dabigatrana.</p>
     </div>
-    <div class="st-legenda">
-      <dl class="st-queixa"><dt>Queixa do plantão</dt><dd>«Preciso encontrar todos os aplicativos da casa sem decorar endereços.»</dd></dl>
-      <dl class="st-obra"><dt>Prescrição de software</dt><dd><img class="st-icone" src="assets/medicina/store.svg" alt="" width="52" height="52" decoding="async"><b>Store</b><span>Os aplicativos da casa num lugar só, da Medicina ao Orquestrator, cada um no pé em que está.</span></dd></dl>
-      <dl class="st-estado"><dt>Estado</dt><dd><span class="st-no-ar"><i></i>No ar</span><span>orquestrator.ai/store</span></dd></dl>
-      <a class="st-botao" href="https://orquestrator.ai/store/"><svg viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect x="0.5" y="0.5" width="5.6" height="5.6" rx="1.6"/><rect x="7.9" y="0.5" width="5.6" height="5.6" rx="1.6"/><rect x="0.5" y="7.9" width="5.6" height="5.6" rx="1.6"/><rect x="7.9" y="7.9" width="5.6" height="5.6" rx="1.6"/></svg>Abrir a Store</a>
     </div>
+    <p class="credito">Voz sintética. O rascunho é o que o Escriba escreveu, neste ritmo; a conferência leva alguns segundos a mais. <button type="button" class="pronta">Ver a nota pronta</button></p>
+  </div>
+</section>
+
+<section class="errata folha" id="termos-medicos" aria-labelledby="t-errata">
+  <div>
+    <h2 id="t-errata">Onde se ouve <q>da Bigatrana</q>, <span class="junto">leia-se</span> dabigatrana.</h2>
+    <p class="fala-corrida">Enquanto a pessoa fala, sai o rascunho. Quando você termina, o Escriba escuta tudo de novo e corrige boa parte dos nomes de remédio, de exame e de doença.</p>
+    <p class="fala-corrida">O vocabulário tem mais de 2.600 termos e siglas de medicina em português, e você acrescenta os seus.</p>
+  </div>
+  <div class="tira">
+    <table>
+      <caption class="so-lido">Trocas reais de um ensaio: o que o rascunho ouviu e o que a versão final escreveu</caption>
+      <thead><tr><th scope="col"><span class="so-lido">Som</span></th><th scope="col">Onde se ouve</th><th scope="col">Leia-se</th></tr></thead>
+      <tbody id="linhas-errata"><tr><td></td><td class="ouvido"><span>da Bigatrana</span></td><td class="certo">dabigatrana</td></tr><tr><td></td><td class="ouvido"><span>ser trixona</span></td><td class="certo">ceftriaxona</td></tr><tr><td></td><td class="ouvido"><span>ocultura</span></td><td class="certo">urocultura</td></tr><tr><td></td><td class="ouvido"><span>pionefrite</span></td><td class="certo">pielonefrite</td></tr><tr><td></td><td class="ouvido"><span>Asashimoto</span></td><td class="certo">Hashimoto</td></tr><tr><td></td><td class="ouvido"><span>Bidazolam</span></td><td class="certo">midazolam</td></tr></tbody>
+    </table>
+    <p class="miudo">Trocas reais de um ensaio nosso: a mesma fala, no rascunho e na versão final, com voz sintética. O Escriba também erra. Por isso ele guarda o que ouviu, e você toca na palavra para comparar.</p>
+  </div>
+</section>
+
+<section class="bilingue folha" id="ingles" aria-labelledby="t-ingles">
+  <h2 id="t-ingles">Ouça em inglês, leia em português.</h2>
+  <div class="livro" id="livro">
+    <p lang="en" id="em-ingles">Catheter ablation is now a first line option for selected patients with atrial fibrillation. But a successful ablation does not mean that you can stop the anticoagulant.</p>
+    <p class="traduzida" id="em-portugues">A ablação por cateter é agora uma opção de primeira linha para pacientes selecionados com fibrilação atrial. Mas uma ablação bem-sucedida não significa que você pode parar o anticoagulante.</p>
+  </div>
+  <div class="linha">
+    <button type="button" class="botao" id="ouvir-palestra"><svg class="toca" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.200v15.600a.8.8 0 0 0 1.200.7l12.300-7.800a.8.8 0 0 0 0-1.400L8.200 3.500A.8.8 0 0 0 7 4.200z"/></svg><svg class="pausa" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.500 4h3.800v16H6.500zM13.700 4h3.800v16h-3.800z"/></svg><span>Ouvir a palestra</span></button>
+    <p>A tradução aparece poucos segundos depois da fala e é feita no iPhone. A nota guarda os dois: o português e o original. Por enquanto, só do inglês para o português.</p>
+  </div>
+</section>
+
+<section class="depois folha" id="resumo" aria-labelledby="t-resumo">
+  <div class="texto">
+    <h2 id="t-resumo">Acabou a aula, vem o resumo.</h2>
+    <p class="fala-corrida">Os pontos principais, o que ficou decidido e o que ficou para fazer. Cada linha guarda o minuto de onde saiu, para você tocar e conferir.</p>
+    <p class="fala-corrida exige">O resumo usa a Apple Intelligence do seu iPhone: 15&nbsp;Pro, 16 ou mais novo. Nos outros, a transcrição e a tradução funcionam igual.</p>
+  </div>
+  <div class="cartao">
+    <div class="topo-cartao"><h3>Resumo</h3><div class="trocador" role="tablist" aria-label="Exemplos de resumo"><button type="button" role="tab" id="aba-r-aula" aria-controls="topicos" aria-selected="true" data-resumo="aula">Aula</button><button type="button" role="tab" id="aba-r-reuniao" aria-controls="topicos" aria-selected="false" tabindex="-1" data-resumo="reuniao">Reunião</button></div></div>
+    <div id="topicos" role="tabpanel" aria-labelledby="aba-r-aula"></div>
+    <p class="miudo">Tópicos escolhidos de resumos feitos por IA, no iPhone, a partir de uma aula e de uma reunião inventadas. Pode errar: toque num tópico para ver a fala.</p>
+  </div>
   </section>
 
-      <p id="disponibilidade" class="disponibilidade">Em preparação para iPhone com iOS 26 ou posterior. Peça o aviso de lançamento por e-mail. O pedido não inicia o teste nem gera cobrança.</p>
-      <div class="legal-links"><a href="termos/#uso">Termos de uso</a><a href="termos/#privacidade">Política de privacidade</a></div>
-    </section>
-  </main>
-  <!-- fim -->
-<div class="c2-rodape"><footer class="rodape" data-peca="rodape">
-  <div class="folha">
-    <div class="colunas">
-      <div class="quem">
-        <a class="marca" href="https://orquestrator.ai/">
-          <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="23.4" fill="none" stroke="currentColor" stroke-width="5"/><rect x="24.3" y="24.3" width="15.4" height="15.4" rx="2.4" transform="rotate(45 32 32)" fill="currentColor"/></svg>
-          Orquestrator
-        </a>
-        <p>Software para médicos e para quem trabalha com várias IAs.</p>
-        <ul class="redes" aria-label="Redes sociais">
-          <li><a href="https://www.instagram.com/orquestrator/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="2.1" y="2.1" width="19.8" height="19.8" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.7" cy="6.3" r="1.25"/></svg></a></li>
-          <li><span role="img" aria-label="TikTok — sem link" title="TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></span></li>
-          <li><span role="img" aria-label="Facebook — sem link" title="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></span></li>
-          <li><span role="img" aria-label="YouTube — sem link" title="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></span></li>
-        </ul>
-      </div>
-      <nav aria-label="Medicina"><h3>Medicina</h3><a href="https://medpanel.orquestrator.ai/">MedPanel</a><a href="https://escriba.orquestrator.ai/">Escriba</a><a href="https://orquestrator.ai/encontro/">Agenda Med</a><a href="https://orquestrator.ai/escala/">Escala</a><a href="https://orquestrator.ai/quadro/">Quadro</a><a href="https://orquestrator.ai/calculadoras/">Calculadoras</a></nav>
-      <nav aria-label="Orquestrator"><h3>Orquestrator</h3><a href="https://orquestrator.app/">Orquestrator App</a><a href="https://orquestrator.app/chat/">Chat Orquestrator</a><a href="https://orquestrator.app/atendimento/">Atendimento do aplicativo</a><a href="https://orquestrator.app/orquestrator-app/enxame/">AI Swarm</a><a href="https://orquestrator.ai/ai-cask/">AI Cask</a></nav>
-      <nav aria-label="A casa"><h3>A casa</h3><a href="https://orquestrator.ai/dev/">orquestrator.dev</a><a href="https://orquestrator.ai/store/">Store</a><a href="termos/#uso">Termos do Escriba</a><a href="termos/#privacidade">Privacidade do Escriba</a><a href="https://orquestrator.ai/privacidade/">Política de Privacidade</a></nav>
-      <nav aria-label="Contato"><h3>Contato</h3><a href="mailto:contato@orquestrator.app">contato@orquestrator.app</a><a href="mailto:comercial@orquestrator.app">comercial@orquestrator.app</a></nav>
-    </div>
-    <p class="legal">© 2026 C&amp;C Health and Research Inova Simples (I.S.) · CNPJ 69.698.763/0001-54 · Iporá – GO</p>
+<section class="indice" id="busca" aria-labelledby="t-busca">
+  <div>
+    <h2 id="t-busca">Em que minuto mesmo?</h2>
+    <p class="fala-corrida">Lembre de uma palavra e caia na frase certa, em qualquer nota. Experimente:</p>
+    <label class="procura"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.250" cy="10.250" r="6.750"/><path d="m15.500 15.500 5.300 5.300"/></svg><input id="pesquisa" type="search" aria-label="Buscar nas notas de exemplo" value="quinta" placeholder="Buscar no que foi dito" maxlength="60" autocomplete="off" spellcheck="false" enterkeyhint="search"></label>
+    <div class="sugestoes" role="group" aria-label="Sugestões de busca"><button type="button">aspirina</button><button type="button">dabigatrana</button><button type="button">desconto</button><button type="button">ablação</button></div>
   </div>
-</footer></div>
-<!-- /fim -->
+  <div class="achados"><p class="quantos" role="status"></p><ol id="achados"></ol></div>
+</section>
 
-  <dialog id="pedido" aria-labelledby="titulo-pedido" aria-describedby="explica">
-    <form method="dialog"><button class="fechar" aria-label="Fechar" autofocus><svg aria-hidden="true"><use href="#fechar"/></svg></button></form>
-    <h2 id="titulo-pedido">Teste de 7 dias</h2>
-    <p class="escolha"></p>
-    <p id="explica">O Escriba está em preparação. Envie um e-mail para receber o aviso de lançamento. Seu teste só começa quando você o ativar.</p>
-    <p class="exclusivo" hidden>Use a mesma conta da assinatura anual ativa do MedPanel. O benefício depende da confirmação dessa assinatura.</p>
-    <a class="link-termos" href="termos/#privacidade">Como usamos seu e-mail</a>
-    <a id="email" class="botao" href="mailto:contato@orquestrator.app">Abrir meu e-mail <svg aria-hidden="true"><use href="#externo"/></svg></a>
-    <div class="copiar"><span>contato@orquestrator.app</span><button id="copiar" type="button">Copiar</button></div>
-    <small role="status" id="retorno"></small>
-  </dialog>
-  <dialog id="galeria" aria-label="Telas do Escriba">
-    <form method="dialog"><button class="fechar" aria-label="Fechar" autofocus><svg aria-hidden="true"><use href="#fechar"/></svg></button></form>
-    <img id="ampliada" width="840" height="1826" alt="" loading="lazy">
-    <p>Tela do app com dados de exemplo.</p>
-  </dialog>
+<section class="dentro folha" id="no-iphone" aria-labelledby="t-dentro">
+  <div>
+    <h2 id="t-dentro">O que foi dito fica no seu iPhone.</h2>
+  </div>
+  <div class="duas">
+    <div><h3>Acontece dentro do aparelho</h3><ul><li>A gravação e a transcrição</li><li>A tradução do inglês</li><li>O resumo e a correção do texto</li><li>A biblioteca, com todas as notas</li></ul></div>
+    <div class="fora"><h3>Usa a internet</h3><ul><li>Baixar os idiomas e o modelo da versão final, 631&nbsp;MB, uma vez só. Abra o app no Wi-Fi antes da primeira aula.</li><li>A assinatura, pela App Store.</li><li>A sua conta, se você quiser criar uma.</li></ul><p class="miudo" style="margin-top:1rem">Uma nota só sai do iPhone quando você compartilha ou exporta.</p></div>
+  </div>
+</section>
+
+<section class="gravador folha" id="gravador" aria-labelledby="t-gravador">
+  <div>
+    <h2 id="t-gravador">O que o gravador do iPhone não faz.</h2>
+    <p class="fala-corrida">Ele grava bem, transcreve em português e não custa nada. O Escriba faz o resto.</p>
+  </div>
+  <table>
+    <thead><tr><td></td><th scope="col">Gravador</th><th scope="col">Escriba</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Grava e transcreve em português</th><td>Sim</td><td>Sim</td></tr>
+      <tr><th scope="row">Vocabulário médico em português</th><td>Não</td><td>Mais de 2.600 termos, e os seus</td></tr>
+      <tr><th scope="row">Traduz do inglês enquanto a pessoa fala</th><td>Não</td><td>Sim</td></tr>
+      <tr><th scope="row">Separa quem falou</th><td>Não</td><td>Sim, em até uma hora de gravação</td></tr>
+      <tr><th scope="row">Resumo*</th><td>Do texto</td><td>Com decisões, tarefas e o minuto de cada uma</td></tr>
+    </tbody>
+  </table>
+  <p class="miudo">Gravador conforme o <a href="https://support.apple.com/pt-br/guide/iphone/iph00953a982/ios">manual do iPhone</a>, consultado em 22/12/2026. * Nos dois, o resumo pede Apple Intelligence.</p>
+</section>
+
+<section class="planos folha" id="planos" aria-labelledby="t-planos">
+  <h2 id="t-planos">14 dias de teste, sem pagar nada.</h2>
+  <ol class="teste">
+    <li><b>No 1º dia</b><span>Você escolhe um plano e começa a usar. Nada é cobrado.</span></li>
+    <li><b>Até o 13º dia</b><span>Mudou de ideia? Cancele em Ajustes, seu nome, Assinaturas.</span></li>
+    <li><b>Depois do 14º dia</b><span>A App Store cobra o plano escolhido e renova sozinha, até você cancelar.</span></li>
+  </ol>
+  <div class="escolha">
+    <div>
+      <dl>
+        <div class="preco"><dt>Anual <span class="ganho">25% a menos</span></dt><dd class="valor">R$&nbsp;359<small>por ano</small></dd><dd class="conta">Sai por <b>R$&nbsp;29,92 por mês</b>. São R$&nbsp;119,80 a menos do que doze meses do plano mensal.</dd></div>
+        <div class="preco"><dt>Mensal</dt><dd class="valor">R$&nbsp;39,90<small>por mês</small></dd><dd class="conta">Para usar só nos meses de que precisar.</dd></div>
+      </dl>
+      <div class="ir so-antes"><a class="botao" href="mailto:contato@orquestrator.app?subject=Quero%20o%20Escriba%20quando%20sair&amp;body=Ol%C3%A1!%20Quero%20saber%20quando%20o%20Escriba%20chegar%20%C3%A0%20App%20Store.">Avise-me quando sair</a><p>Pedir o aviso não assina nem cobra nada. Os preços valem no lançamento.</p></div>
+      <p class="medpanel">Já assina o <b>MedPanel anual</b>, o nosso painel para médicos? O Escriba anual sai por R$&nbsp;239,40 em vez de R$&nbsp;359, um terço a menos. <a href="mailto:contato@orquestrator.app?subject=C%C3%B3digo%20do%20Escriba%20para%20quem%20assina%20o%20MedPanel">Pedir o meu código</a></p>
+    </div>
+    <div class="inclui">
+      <h3>Tudo isto nos dois planos</h3>
+      <ul>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.800 3.600 3.600L13.500 4"/></svg>Transcrição em português enquanto a pessoa fala</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.800 3.600 3.600L13.500 4"/></svg>Tradução do inglês para o português, ao vivo</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.800 3.600 3.600L13.500 4"/></svg>Vocabulário médico, mais os seus próprios termos</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.800 3.600 3.600L13.500 4"/></svg>Resumo com decisões e tarefas*</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.800 3.600 3.600L13.500 4"/></svg>Texto corrigido* e falas separadas por pessoa</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.800 3.600 3.600L13.500 4"/></svg>Exportação em PDF, TXT ou Markdown</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.800 3.600 3.600L13.500 4"/></svg>Busca em todas as notas</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.800 3.600 3.600L13.500 4"/></svg>Gravação na hora ou áudio que você já tem</li>
+      </ul>
+      <p class="miudo">* O resumo e a correção do texto pedem Apple Intelligence: iPhone 15 Pro, 16 ou mais novo.</p>
+    </div>
+  </div>
+</section>
+
+<section class="perguntas folha" id="perguntas" aria-labelledby="t-perguntas">
+  <div class="lado">
+    <h2 id="t-perguntas">Antes de baixar</h2>
+  </div>
+  <div>
+    <details class="so-antes" open><summary>Quando sai?</summary><p>O Escriba está em preparação para a App Store. Peça o aviso e a gente escreve no dia em que ele sair.</p></details>
+    <details><summary>Funciona no meu iPhone?</summary><p>Funciona do iPhone 13 em diante, com iOS 26 ou posterior. O resumo e a correção do texto pedem Apple Intelligence: iPhone 15 Pro, 16 ou mais novo. Não há versão para Android.</p></details>
+    <details><summary>Ele acerta tudo?</summary><p>Não. Sala barulhenta, gente falando junto, nome próprio e termo raro ainda confundem. O Escriba guarda o áudio, marca os termos que ajustou e deixa você ouvir o trecho. Confira antes de usar, principalmente remédio, dose e a palavra «não».</p></details>
+    <details><summary>Aguenta uma aula de duas horas?</summary><p>A gravação continua com a tela bloqueada, e o aplicativo não impõe limite de tempo. Deixe espaço livre: uma hora de áudio ocupa cerca de 350 MB. A separação de quem falou vale para gravações de até uma hora.</p></details>
+    <details><summary>Serve para reunião por Teams ou Meet?</summary><p>Serve com o iPhone ao lado e o som saindo pelo computador: ele escuta pelo microfone, como você.</p></details>
+    <details><summary>Serve para quem não é da saúde?</summary><p>Serve. Reunião, aula de qualquer matéria e palestra em inglês funcionam igual. O vocabulário que já vem pronto é o de medicina; os termos da sua área, você acrescenta.</p></details>
+    <details><summary>Posso usar em consulta?</summary><p>Ele não foi feito para isso. Não é prontuário e não substitui a sua avaliação. Evite gravar o que identifique um paciente.</p></details>
+    <details><summary>Preciso criar conta?</summary><p>Não. Você baixa, escolhe o plano na App Store e começa. O pagamento usa a sua conta Apple; não pedimos cartão.</p></details>
+    <details><summary>E se eu perder ou trocar de iPhone?</summary><p>As notas ficam só no aparelho e não vão para a nuvem. Se ele se perder, elas se perdem junto. Exporte os textos importantes em PDF, TXT ou Markdown; o áudio, por enquanto, não sai do aplicativo.</p></details>
+    <details><summary>Posso gravar qualquer aula?</summary><p>Avise quem está falando e siga a regra da faculdade, da empresa ou do congresso. A gravação é para o seu estudo, não para publicar.</p></details>
+  </div>
+</section>
+
+<section class="fecho folha" aria-labelledby="t-fecho">
+  <div>
+    <h2 id="t-fecho">A próxima aula já pode sair escrita.</h2>
+    <div class="ir so-antes"><a class="botao" href="mailto:contato@orquestrator.app?subject=Quero%20o%20Escriba%20quando%20sair&amp;body=Ol%C3%A1!%20Quero%20saber%20quando%20o%20Escriba%20chegar%20%C3%A0%20App%20Store.">Avise-me quando sair</a><p><b>14 dias de teste, sem cobrança.</b></p></div>
+  </div>
+  <div class="colofao"><img src="pagina/icone.webp" width="110" height="110" alt=""><p>Alguns escribas assinavam a última página com o lugar em que escreveram. Este foi feito em Iporá, Goiás, para o português que a gente fala.</p></div>
+</section>
+</main>
+
+<footer class="rodape folha">
+  <div class="colunas">
+    <div class="quem"><a href="https://orquestrator.ai/"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="23.400" fill="none" stroke="currentColor" stroke-width="5"/><rect x="24.300" y="24.300" width="15.400" height="15.400" rx="2.400" transform="rotate(45 32 32)" fill="currentColor"/></svg>Orquestrator</a><p>Software para médicos e para quem trabalha com várias IAs.</p></div>
+    <nav aria-label="Escriba"><h3>Escriba</h3><a href="termos/#uso">Termos de uso</a><a href="termos/#privacidade">Privacidade</a><a href="https://orquestrator.ai/store/">Todos os aplicativos</a></nav>
+    <nav aria-label="Medicina" class="da-casa"><h3>Medicina</h3><a href="https://medpanel.orquestrator.ai/">MedPanel</a><a href="https://orquestrator.ai/encontro/">Agenda Med</a><a href="https://orquestrator.ai/escala/">Escala</a><a href="https://orquestrator.ai/quadro/">Quadro</a><a href="https://orquestrator.ai/calculadoras/">Calculadoras</a></nav>
+    <nav aria-label="Orquestrator" class="da-casa"><h3>Orquestrator</h3><a href="https://orquestrator.app/">Orquestrator App</a><a href="https://orquestrator.app/chat/">Chat Orquestrator</a><a href="https://orquestrator.ai/ai-cask/">AI Cask</a><a href="https://orquestrator.ai/store/">Todos os aplicativos</a></nav>
+    <nav aria-label="Contato"><h3>Contato</h3><a href="mailto:contato@orquestrator.app">contato@orquestrator.app</a><a href="mailto:comercial@orquestrator.app">comercial@orquestrator.app</a></nav>
+  </div>
+  <p class="legal">© 2026 C&amp;C Health and Research Inova Simples (I.S.), CNPJ 69.698.763/0001-54, Iporá, GO</p>
+</footer>
+
+<div class="acompanha" id="acompanha"><img src="pagina/icone.webp" width="84" height="84" alt=""><p><b>Escriba</b>14 dias de teste</p><a class="botao so-antes" href="mailto:contato@orquestrator.app?subject=Quero%20o%20Escriba%20quando%20sair&amp;body=Ol%C3%A1!%20Quero%20saber%20quando%20o%20Escriba%20chegar%20%C3%A0%20App%20Store.">Avise-me</a></div>
+
+<script type="application/json" id="dados">{"aula":{"dur":24.24,"onda":"00000ozxh2zqljeouzvvjbqqrngdeovwsa102lzzukxxmjotn8h732kvqknlafqrjfd13uobeonpeghfmlllg34lcfhlkoefigkljg269kojkeb83122221115si13wqnsjcf715node81dpmj71hleb537b9753200000000000000000t81fvtquzztr3bsja7eqsl65hfc953ekqigbfptqrbje2nmf2apwd3affikf24fysnm836f5233216lzxmq5lslruvhhkmsi22cizunjlqjftognqth9mjkke7gfieb72232100000000000000001ikb1ozvqmgomazq945yqfomtqqkd42bmqoi4kqoc5dqrlajoga7dhf54200000000000000009gluutb6uonnl39nqrtskpjmm33irwuhsqoopqo9j43qxhboorqhed9domkqpf21554133212kudzzth3lisecszwrpjbf71f7ekjlcgvtqolia9rgcoanrc11giwtpnmkjprfdq83iijkbdmieb852111111112jgl33lzp27cg25kllll814glgc6244310000000000000","palavras":[["Bom",1.92,1],["pessoal,",2.41,0],["vamos",2.41,0],["lá,",2.92,0],["hoje",2.93,0],["a",3.42,0],["gente",3.43,0],["fala",3.43,0],["de",3.92,0],["anticoagulação",4.42,0],["na",4.82,0],["fibrilação",5.82,0],["atrial,",6.32,0],["que",6.32,0],["é",6.32,0],["tema",6.73,0],["de",6.73,0],["todo",7.23,0],["plantão,",7.72,0],["né?",8.71,0],["A",8.71,0],["primeira",9.21,0],["pergunta",9.62,0],["é",9.62,0],["esse",10.12,0],["doente",10.12,0],["tem",10.61,0],["prótese",11.02,0],["mecânica",11.52,0],["ou",12.02,0],["estenose",12.51,0],["mitral",12.52,0],["moderada",13.02,0],["ou",13.92,0],["grave.",14.41,0],["Se",14.91,0],["tem",15.42,0],["evarfarina,",15.92,0],["não",15.92,0],["tem",16.82,0],["conversa.",17.32,0],["Se",17.82,0],["não",17.82,0],["tem",17.82,0],["a",18.32,0],["primeira",18.32,0],["escolha,",18.82,0],["é",18.82,0],["o",19.22,0],["anticoagulante",20.21,0],["direto,",20.22,0],["Rivaroxabana,",20.72,0],["a",21.12,0],["Pixabana,",21.62,0],["da",22.13,0],["Bigatrana",22.62,0],["e",23.13,0],["Eedoxabana.",24.02,0],["Os",24.02,1],["quatro",24.06,0],["caem",24.06,0],["na",24.06,0],["prova",24.06,0],[".",24.12,0]]},"palestra":{"dur":13.35,"onda":"0000000007uzxd4tykutolleakrqrlklef8541111116nnirstssvxpdck8544zzwjm7bkpnpqqmiflonb5bggifb4bfjhhgjoj515ib48ainjgkfc645fa111111111kq9b1qtoa9ebikke54jnaemjjlmkeih74310000000000000000000000000000000gmwmljmc9hgzzkm63kjjle9cmrpohmkca54112121krlhruvzwb9gmruspnjeb97foh41001aiaamlgkl6ezvwp304heeinnd9g5ahmlmnpoc8g87532000000000000000000000000","palavras":[["A",4.83,1],["ablação",4.83,0],["do",4.83,0],["cateter",4.83,0],["é",5.28,0],["agora",5.28,0],["uma",6.28,0],["opção",6.28,0],["de",6.28,0],["primeira",6.28,0],["linha",6.6,0],["para",7.88,0],["pacientes",7.88,0],["selecionados",7.88,0],["com",8.13,0],["fibrilação",8.13,0],["atrial.",8.13,0],["Mas",10.79,1],["uma",11.79,0],["ablação",11.79,0],["bem-sucedida",12.09,0],["não",12.09,0],["significa",12.09,0],["que",12.09,0],["você",13.34,0],["pode",13.34,0],["parar",13.34,0],["o",13.34,0],["anticoagulante.",13.34,0]],"ingles":[["Catheter",1.01],["ablation",1.91],["is",2.91],["now",2.91],["a",2.91],["first",2.91],["line",3.91],["option",3.91],["for",3.91],["selected",4.81],["patients",4.81],["with",5.81],["atrial",5.81],["fibrillation.",6.72],["But",8.71],["a",8.71],["successful",8.71],["ablation",9.61],["does",10.62],["not",10.62],["mean",10.62],["that",10.62],["you",11.51],["can",11.51],["stop",11.51],["the",11.51],["anticoagulant.",12.55]]},"reuniao":{"dur":22.07,"onda":"00000uw52zomg78itsrmjla2qzkahskliqn28pghmc88iihglb68igfiyztifhe71111102hkon2p71ek888emib398b8cda914kjhb28c111111huzg8ryi98chfdekmlvoiie79b68jih8jkd94654200000000000000000gyzulxj13dkoe4solmoqlb15b825iikwznhhkonhkxsl42k515gqnifa62116mo74ixkkousc6kllbdf8ilkkif9fjg5553100000000000000000hzzye2gvhkmzlfmnf1qsmifa211059kqt9ea1cne99apki4p93sh93all9ab9coh82gi513nmneof99foiki88jkjepqmheedb5111111115sooyzxd1bmk9dl9bo5dudeg6klb41opkb5magb16cigdb75310000000000000000001xzzsc9aoc2lvj89hd99gjhffe4111116szvvj5nzzmfp7aqkc1ltsh7klc4anidkbd4bljdc678841000000000000000","palavras":[["Eu",1.94,1],["pensei",1.94,0],["em",2.44,0],["fazer",2.44,0],["uma",2.94,0],["promoção",2.95,0],["na",3.93,0],["sandália",3.93,0],["30",4.43,0],["por",4.82,0],["cento",4.82,0],["de",5.82,0],["desconto",5.83,0],["para",6.32,0],["ver",6.33,0],["se",6.33,0],["gira",6.73,0],["antes",6.73,0],["do",7.73,0],["inverno.",7.73,0],["Olha,",8.71,0],["30",8.71,0],["é",9.21,0],["muito,",9.21,0],["a",9.61,0],["margem",9.61,0],["já",10.11,0],["é",10.11,0],["pequena,",10.62,0],["eu",10.62,0],["faria",11.12,0],["20",11.12,0],["no",12.02,0],["máximo.",12.52,0],["Está",13.02,0],["fechado",13.53,0],["então,",14.02,0],["20",14.03,0],["por",14.41,0],["cento",14.41,0],["a",14.91,0],["partir",14.91,0],["de",15.42,0],["sexta-feira",15.91,0],["só",15.92,0],["na",16.32,0],["sandália.",17.32,0],["Renata,",17.82,1],["você",17.82,0],["faz",17.82,0],["o",17.83,0],["cartaz",18.33,0],["da",18.43,0],["vitrine",18.43,0],[".",19.22,0],["Faço,",20.22,0],["faço",20.22,0],["sim,",20.72,0],["eu",21.13,0],["entrego",21.62,0],["o",21.63,0],["cartaz",21.63,0],["na",21.81,0],["quinta",21.81,0],["de",21.84,0],["tarde.",21.84,0]]},"errata":[["da Bigatrana","dabigatrana"],["ser trixona","ceftriaxona"],["ocultura","urocultura"],["pionefrite","pielonefrite"],["Asashimoto","Hashimoto"],["Bidazolam","midazolam"]],"resumos":{"aula":[["",[[74,"Dose da apixabana: cinco miligramas duas vezes ao dia, reduzida para dois e meio com dois de três critérios","Agora dose da apixabana, é cinco miligramas duas vezes ao dia e eu reduzo pra dois e meio quando tem dois de três critérios, idade de oitenta anos ou mais, peso de sessenta quilos ou menos e creatinina de um e meio pra cima."],[89,"A dabigatrana não é usada com clearance renal abaixo de trinta","A dabigatrana é a que mais depende do rim, então com clearance abaixo de trinta eu não uso."]]],["Decisões",[[102,"A discussão de caso é marcada para quinta-feira, às dez horas","a gente combina assim, a discussão de caso fica pra quinta-feira, às dez horas. Fechado."]]],["Tarefas",[[89,"O artigo com tabela de doses será enviado no grupo hoje à noite","Bom, eu vou mandar o artigo da tabela de doses no grupo hoje à noite"]]]],"reuniao":[["",[[0,"O estoque de sandália está parado desde março com cento e quarenta pares no depósito","primeiro ponto é o estoque de sandália que tá parado desde março, são cento e quarenta pares ainda lá no depósito."],[60,"A operadora afirmou que o problema é o sinal do chip, não o aparelho","Eu liguei pra operadora na segunda e eles falaram que não era o aparelho, que era o sinal do chip"]]],["Decisões",[[31,"A promoção da sandália será de vinte por cento a partir de sexta-feira, só na sandália","tá, fechado então, vinte por cento a partir de sexta-feira, só na sandália"]]],["Tarefas",[[31,"Renata fará o cartaz da vitrine e entregará na quinta-feira à tarde","Renata, você faz o cartaz da vitrine? Faço, faço sim, eu entrego o cartaz na quinta de tarde pra dar tempo de imprimir"]]]]},"notas":[["Fibrilação atrial",[[0,"Bom pessoal, vamos lá, hoje a gente fala de anticoagulação na fibrilação atrial, que é tema de todo plantão, né?"],[8,"A primeira pergunta é, esse doente tem prótese mecânica ou estenose mitral moderada ou grave?"],[14,"Se tem, é varfarina, não tem conversa."],[17,"Se não tem, a primeira escolha é o anticoagulante direto, rivaroxabana, apixabana, dabigatrana e edoxabana. Os quatro caem na prova."],[47,"E ó, cuidado, risco alto de sangrar não proíbe anticoagular, tá."],[57,"Professor, e a aspirina, ainda dá pra usar naquele paciente que tem medo de sangrar?"],[63,"Não, a aspirina protege mal contra AVC na FA, então esquece aspirina pra isso."],[74,"A apixabana é cinco miligramas duas vezes ao dia, e eu reduzo pra dois e meio quando tem dois de três critérios."],[89,"A dabigatrana é a que mais depende do rim, então com clearance abaixo de trinta eu não uso."],[102,"E a gente combina assim, a discussão de caso fica pra quinta-feira, às dez horas. Fechado."]]],["Reunião da loja",[[0,"Então gente vamos começar rapidinho porque a loja abre às nove."],[5,"Primeiro ponto é o estoque de sandália que tá parado desde março, são cento e quarenta pares ainda lá no depósito."],[17,"Eu pensei em fazer uma promoção, sei lá, trinta por cento de desconto pra ver se gira antes do inverno."],[21,"Olha trinta é muito viu, a margem da sandália já é pequena, com trinta a gente fica no zero a zero."],[31,"Tá, fechado então, vinte por cento a partir de sexta-feira, só na sandália, não entra bota nem tênis nessa promoção."],[40,"Renata, você faz o cartaz da vitrine?"],[42,"Faço, faço sim, eu entrego o cartaz na quinta de tarde pra dar tempo de imprimir."],[94,"Não, por enquanto continua até as duas, não muda nada no sábado."]]],["Ablação por cateter",[[0,"A ablação por cateter é agora uma opção de primeira linha para pacientes selecionados com fibrilação atrial."],[7,"Mas uma ablação bem-sucedida não significa que você pode parar o anticoagulante."]]]],"sons":{"aula":"pagina/aula.mp3","palestra":"pagina/palestra.mp3","reuniao":"pagina/reuniao.mp3","e0":"pagina/e0.mp3","e1":"pagina/e1.mp3","e2":"pagina/e2.mp3","e3":"pagina/e3.mp3","e4":"pagina/e4.mp3","e5":"pagina/e5.mp3"}}</script>
+<script defer src="pagina/pagina.js"></script>
 </body>
 </html>
