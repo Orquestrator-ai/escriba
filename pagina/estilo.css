@@ -324,6 +324,30 @@ details p a{color:var(--tinta);text-underline-offset:.25em}
 .topo .botao,.acompanha .botao{white-space:nowrap}
 .acompanha .botao{background:var(--claro);color:#171512;min-height:2.75rem;padding:.3em 1.15em}
 
+@media (hover:hover){
+  .botao:hover{background:var(--tom);color:#fffaf2}
+  :root[data-tema=escuro] .botao:hover{color:#171512}
+  :root[data-tema=escuro] .bilingue .botao:hover{color:#fff6ea}
+  .topo nav a:hover{color:var(--tinta)}
+  .topo .tema:hover{color:var(--tinta)}
+  .cenas button:hover{border-color:var(--tinta);color:var(--tinta)}
+  .ouvir:hover{background:var(--tinta);color:var(--papel)}
+  .bilingue .botao:hover{background:#171512;color:#fff6ea}
+  .sugestoes button:hover{border-color:var(--claro);color:var(--claro)}
+  summary:hover{color:var(--tom)}
+  .rodape nav a:hover{color:var(--tinta);text-decoration:underline;text-underline-offset:.25em}
+  .topico:hover time{color:var(--tom);text-decoration:underline;text-underline-offset:.25em}
+  .pequeno-play:hover{background:var(--rubro);border-color:var(--rubro);color:#fffaf2}
+}
+@media (max-width:759px){
+  .topo .botao,.topo .tema{display:none!important}
+  .rodape .da-casa{display:none}
+}
+@media (max-width:999px){
+  .errata{gap:1.5rem}
+  .errata>div:first-child{display:contents}
+  .errata .tira{order:1}.errata .fala-corrida{order:2;margin-top:0}.errata .fala-corrida+.fala-corrida{margin-top:-.6rem}
+}
 @media (min-width:560px) and (max-width:999px){
   .cena{--fone:19rem}
   .coracao{width:calc(var(--fone)*1.37);left:calc(var(--fone)*-0.16);top:calc(var(--fone)*0.18)}
