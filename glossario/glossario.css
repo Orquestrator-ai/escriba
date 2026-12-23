@@ -1,0 +1,95 @@
+html{scroll-behavior:auto;scroll-padding-top:0}
+/* Glossário: um dicionário impresso. A sílaba em vermelho é a rubrica, o título que os escribas faziam com outra tinta. */
+.glossario .topo{position:static}
+.glossario .topo .botao{display:inline-flex!important}
+.glossario .topo .tema{display:grid!important}
+.abertura{padding-top:clamp(1.4rem,4vw,3.2rem);padding-bottom:clamp(1.2rem,2.4vw,1.9rem)}
+.glossario h1{font-size:clamp(4.1rem,17.5vw,8.6rem)}
+.abertura .sub{max-width:31em}
+.abertura .sub a,.sobre p a:not(.botao),.credito-lista a{text-decoration-color:var(--tom);text-decoration-thickness:1px;text-underline-offset:.22em}
+
+.buscador{position:sticky;top:0;z-index:30;background:var(--papel);padding-top:max(.7rem,env(safe-area-inset-top));border-bottom:1px solid transparent;transition:border-color .2s}
+.buscador.presa{border-color:var(--fio)}
+.buscador form{display:flex;align-items:center;gap:1.6rem;padding-bottom:.7rem}
+.buscador .caixa{flex:1;display:flex;align-items:center;gap:.7rem;min-height:3.4rem;padding:.3rem .4rem .3rem 1.2rem;border:1.5px solid var(--tinta);border-radius:9rem;background:var(--folha)}
+.buscador .caixa:focus-within{outline:3px solid var(--tom);outline-offset:3px}
+.buscador .caixa svg{flex:none;width:1.25rem;height:1.25rem;color:var(--suave)}
+.buscador input{flex:1;min-width:0;border:0;background:none;outline:0;padding:.4rem 0;font-size:1.15rem;-webkit-appearance:none;appearance:none}
+.buscador input::placeholder{color:var(--suave);opacity:1}
+.buscador input::-webkit-search-cancel-button{display:none}
+#limpar{flex:none;min-height:2.6rem;padding:0 1.05rem;border-radius:9rem;font-size:.96rem;font-weight:500}
+.guia{display:none}
+
+.letras{display:flex;overflow-x:auto;scrollbar-width:none;padding:0 calc(var(--margem) - .5rem) .35rem;-webkit-mask:linear-gradient(90deg,transparent,#000 1rem,#000 calc(100% - 1rem),transparent);mask:linear-gradient(90deg,transparent,#000 1rem,#000 calc(100% - 1rem),transparent)}
+.letras::-webkit-scrollbar{display:none}
+.letras a{flex:none;display:grid;place-items:center;min-width:2.4rem;height:2.75rem;font:400 1.45rem/1 var(--titulo);text-decoration:none;color:var(--suave);border-radius:.6rem}
+.letras a[aria-current]{color:var(--tom)}
+.letras a:not([href]){opacity:.35}
+
+.filtros{display:flex;gap:.45rem;overflow-x:auto;scrollbar-width:none;margin-inline:calc(var(--margem)*-1);padding:1.1rem var(--margem) .2rem}
+.filtros::-webkit-scrollbar{display:none}
+.filtros button{flex:none;min-height:2.75rem;padding:.2rem 1rem;border:1px solid var(--fio);border-radius:9rem;font-size:.97rem;white-space:nowrap}
+.filtros button small{font-size:.86rem;color:var(--suave);margin-left:.35em;font-variant-numeric:tabular-nums}
+.filtros button[aria-pressed=true]{background:var(--tinta);border-color:var(--tinta);color:var(--papel)}
+.filtros button[aria-pressed=true] small{color:inherit;opacity:.75}
+
+.letra{scroll-margin-top:calc(var(--barra,7.6rem) - 1.4rem);padding-top:2.6rem}
+.letra>h2{font-size:clamp(4.6rem,13vw,7.4rem);line-height:.8;padding-bottom:1.1rem;border-bottom:1px solid var(--fio)}
+.silaba{padding-top:1.5rem}
+.silaba h3{font:italic 400 1.9rem/1 var(--titulo);color:var(--tom);margin-bottom:.35rem}
+.lista li{break-inside:avoid;display:flex;align-items:baseline;gap:.6rem;border-bottom:1px solid color-mix(in srgb,var(--fio) 55%,transparent)}
+.lista a{flex:1;min-width:0;padding:.62rem 0;font:400 1.12rem/1.35 var(--livro);text-decoration:none;overflow-wrap:anywhere}
+abbr{text-decoration:none;font-weight:600;font-size:.9rem;letter-spacing:.01em;color:var(--suave)}
+.lista.por-sigla abbr{order:-1;flex:none;width:5.2rem;color:var(--tinta)}
+
+#resultado{padding-top:1.7rem;min-height:42vh;max-width:62rem}
+#resultado h2{font:400 1.12rem/1.4 var(--texto);letter-spacing:0;color:var(--suave);text-wrap:pretty}
+#resultado h2 b{font-weight:600;color:var(--tinta);overflow-wrap:anywhere}
+.achado{display:grid;gap:.3rem 1.5rem;padding:1.05rem 0 1rem;border-bottom:1px solid var(--fio)}
+.achado .nome{font:400 clamp(1.65rem,3.4vw,2.15rem)/1.1 var(--titulo);letter-spacing:-.012em;overflow-wrap:anywhere}
+.achado .nome abbr{font:600 1rem/1 var(--texto);margin-left:.45rem;white-space:nowrap}
+.achado p{font-size:.97rem;line-height:1.45;color:var(--suave)}
+.achado p a{color:var(--tinta);text-decoration-color:var(--fio);text-underline-offset:.22em}
+.achado p a:hover{text-decoration-color:var(--tom)}
+mark{background:none;color:var(--tom)}
+.vazio{max-width:34rem;padding-top:.6rem}
+.vazio p{font-size:1.06rem;line-height:1.5}
+.vazio p+p{margin-top:1.1rem}
+#mais{margin-top:1.4rem;min-height:2.9rem;padding:.3rem 1.4rem;border:1.5px solid var(--tinta);border-radius:9rem;font-weight:500}
+
+.sobre{display:grid;gap:3rem;padding-top:var(--vao);padding-bottom:var(--vao)}
+.sobre h2{font-size:clamp(2.2rem,5vw,3.1rem)}
+.sobre p{margin-top:.95rem;max-width:35rem;line-height:1.6}
+.sobre .botao{margin-top:.35rem}
+
+/* Página dos créditos */
+.credito-lista{max-width:48rem;padding-bottom:var(--vao)}
+.credito-lista h2{font-size:clamp(2rem,4.6vw,2.9rem);margin:3rem 0 1rem}
+.credito-lista p{margin-top:.95rem;line-height:1.6;overflow-wrap:anywhere}
+.credito-lista li{padding:.6rem 0;border-bottom:1px solid var(--fio);font-size:.97rem;line-height:1.5;overflow-wrap:anywhere;content-visibility:auto;contain-intrinsic-size:auto 4rem}
+
+@media (hover:hover){
+  .lista a:hover{color:var(--tom)}
+  .letras a[href]:hover{color:var(--tinta)}
+  .filtros button[aria-pressed=false]:hover{border-color:var(--tinta)}
+}
+@media (min-width:46rem){
+  .lista{columns:15.500rem auto;column-gap:2.400rem}
+  .lista a{padding:.42rem 0;font-size:1.06rem}
+  .silaba{display:grid;grid-template-columns:4.400rem minmax(0,1fr);padding-top:1.700rem}
+  .silaba h3{padding-top:.35rem;margin:0}
+  .achado{grid-template-columns:minmax(0,1fr) 15rem;align-items:baseline}
+  .achado .nome{grid-column:1}
+  .achado .de-onde{grid-column:2;grid-row:1/span 2;text-align:right}
+  .sobre{grid-template-columns:repeat(2,minmax(0,1fr));gap:4rem}
+}
+@media (min-width:64rem){
+  .guia{display:block;flex:none;width:23rem;text-align:right;font:italic 400 1.250rem/1.2 var(--titulo);color:var(--suave);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .glossario{--dedeira:2.700rem}
+  .letras{position:fixed;right:0;top:50%;transform:translateY(-50%);flex-direction:column;padding:0;overflow:visible;-webkit-mask:none;mask:none;gap:0}
+  .letras a{min-width:var(--dedeira);height:min(1.950rem,3.350vh);font-size:1.200rem;border-radius:9rem 0 0 9rem}
+  .letras a[aria-current]{background:var(--tinta);color:var(--papel)}
+  .corpo{padding-right:max(var(--margem),4.200rem)}
+}
+@media (prefers-reduced-motion:reduce){.buscador{transition:none}}
+@media print{.buscador,.filtros,.topo,.rodape,.sobre .botao{display:none}}

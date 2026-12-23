@@ -151,6 +151,7 @@ h1 em{color:var(--tom);letter-spacing:-.036em;padding-right:.04em}
 .errata h2 q{quotes:'«' '»';font-style:italic;letter-spacing:-.036em;white-space:nowrap}
 .fala-corrida{font-size:clamp(1.06rem,1.35vw,1.19rem);line-height:1.58;max-width:31em;margin-top:1.4rem;text-wrap:pretty}
 .fala-corrida+.fala-corrida{margin-top:.9rem}
+.fala-corrida a{text-decoration-color:var(--tom);text-decoration-thickness:1px;text-underline-offset:.22em}
 .exige{font-size:1rem;color:var(--suave)}
 .junto{white-space:nowrap}
 .tira{container-type:inline-size;background:var(--folha);border:1px solid var(--fio);border-radius:.25rem;box-shadow:0 1.4rem 2.4rem -2rem #2a1a0766;padding:clamp(1.1rem,2.6vw,2rem) clamp(.7rem,2.8vw,2.2rem)}
